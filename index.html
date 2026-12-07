@@ -2,12 +2,42 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Trade With Vikas</title>
 
+<meta name="description" content="Trade With Vikas - Trading education and market learning community.">
+
+<!-- META PIXEL CODE -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){
+n.callMethod?n.callMethod.apply(n,arguments):
+n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];
+t=b.createElement(e);t.async=!0;
+t.src=v;
+s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)
+}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('init', '903362779500921');
+fbq('track', 'PageView');
+</script>
+
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=903362779500921&ev=PageView&noscript=1"/>
+</noscript>
+<!-- END META PIXEL -->
+
 <style>
+
 * {
     margin: 0;
     padding: 0;
@@ -16,24 +46,24 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: #0b1020;
+    background: #080e20;
     color: white;
 }
 
 header {
-    padding: 22px 8%;
+    padding: 25px 8%;
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
 
 .logo {
-    font-size: 23px;
+    font-size: 25px;
     font-weight: bold;
 }
 
 .logo span {
-    color: #20d49a;
+    color: #00d69a;
 }
 
 .hero {
@@ -50,89 +80,117 @@ header {
 }
 
 .content h4 {
-    color: #20d49a;
-    letter-spacing: 3px;
+    color: #00d69a;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
 }
 
 .content h1 {
-    font-size: 55px;
-    margin: 20px 0;
-    line-height: 1.1;
+    font-size: 58px;
+    line-height: 1.15;
+    margin-bottom: 25px;
 }
 
 .content h1 span {
-    color: #20d49a;
+    color: #00d69a;
 }
 
 .content p {
-    color: #b5bfd0;
+    color: #b9c2d5;
     font-size: 18px;
-    line-height: 1.7;
-}
-
-.btn {
-    display: inline-block;
-    margin-top: 30px;
-    padding: 16px 25px;
-    background: #20d49a;
-    color: #06140f;
-    text-decoration: none;
-    font-weight: bold;
-    border-radius: 8px;
-}
-
-.btn:hover {
-    background: #15b982;
+    line-height: 1.8;
 }
 
 .photo {
     width: 420px;
     max-width: 100%;
-    border: 5px solid #20d49a;
+    border: 5px solid #00d69a;
     border-radius: 25px;
-    box-shadow: 0 0 35px #20d49a55;
+    box-shadow: 0 0 35px #00d69a55;
+    object-fit: cover;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 17px 28px;
+    background: #00d69a;
+    color: #06140f;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #00b982;
+    transform: translateY(-3px);
 }
 
 .about {
-    padding: 70px 8%;
+    padding: 75px 8%;
     text-align: center;
-    background: #121a2d;
+    background: #121a30;
 }
 
 .about h2 {
     font-size: 35px;
-    margin-bottom: 20px;
+    margin-bottom: 25px;
 }
 
 .about p {
-    color: #b5bfd0;
-    line-height: 1.8;
-    max-width: 700px;
+    color: #b9c2d5;
+    max-width: 750px;
     margin: auto;
+    line-height: 1.9;
+    font-size: 17px;
+}
+
+.contact {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.contact p {
+    color: #b9c2d5;
 }
 
 footer {
-    text-align: center;
     padding: 30px 8%;
+    text-align: center;
+    background: #050916;
     color: #9ba8bd;
     font-size: 13px;
-    line-height: 1.7;
+    line-height: 1.8;
 }
 
 @media(max-width: 768px) {
+
     .hero {
         flex-direction: column-reverse;
         text-align: center;
+        padding-top: 40px;
     }
 
     .content h1 {
-        font-size: 42px;
+        font-size: 43px;
     }
 
     .photo {
         width: 300px;
     }
+
+    .logo {
+        font-size: 21px;
+    }
 }
+
 </style>
 </head>
 
@@ -144,9 +202,12 @@ footer {
     </div>
 </header>
 
+<!-- HERO SECTION -->
+
 <section class="hero">
 
     <div class="content">
+
         <h4>WELCOME TO MY WORLD</h4>
 
         <h1>
@@ -163,9 +224,12 @@ footer {
 
         <a class="btn"
         href="https://t.me/+HNFm2WvKQQhlMzg1"
-        target="_blank">
+        target="_blank"
+        rel="noopener noreferrer"
+        onclick="if(typeof fbq==='function') fbq('trackCustom','TelegramClick');">
             JOIN TELEGRAM 🚀
         </a>
+
     </div>
 
     <img src="profile.png"
@@ -174,29 +238,62 @@ footer {
 
 </section>
 
+<!-- ABOUT SECTION -->
+
 <section class="about">
-    <h2>About Trade With Vikas</h2>
+
+    <h2>ABOUT TRADE WITH VIKAS</h2>
 
     <p>
         Welcome to Trade With Vikas.
         Join our Telegram community to stay
         connected and learn about the stock market.
+
         Keep learning, stay disciplined and
         understand the risks before trading.
     </p>
+
 </section>
 
+<!-- CONTACT SECTION -->
+
+<section class="contact">
+
+    <h2>JOIN OUR COMMUNITY</h2>
+
+    <p>
+        Connect with Trade With Vikas on Telegram.
+    </p>
+
+    <a class="btn"
+    href="https://t.me/+HNFm2WvKQQhlMzg1"
+    target="_blank"
+    rel="noopener noreferrer">
+        CONTACT US ON TELEGRAM
+    </a>
+
+</section>
+
+<!-- FOOTER -->
+
 <footer>
+
     <p>
         DISCLAIMER: This website is for educational
-        purposes only. Nothing here is financial
-        advice or a recommendation to buy or sell.
-        Trading involves financial risk. Do your
-        own research before making decisions.
+        and informational purposes only.
+
+        Nothing here is financial advice or a
+        recommendation to buy or sell securities.
+
+        Trading involves financial risk.
+        Do your own research before making decisions.
     </p>
 
     <br>
-    © 2026 Trade With Vikas. All Rights Reserved.
+
+    © 2026 TRADE WITH VIKAS.
+    ALL RIGHTS RESERVED.
+
 </footer>
 
 </body>
