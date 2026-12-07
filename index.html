@@ -2,15 +2,13 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Trade With Vikas</title>
+<meta name="description" content="Trade With Vikas - Trading Learning Community">
 
-<meta name="description" content="Trade With Vikas - Trading education and market learning community.">
-
-<!-- META PIXEL CODE -->
+<!-- META PIXEL -->
 <script>
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){
@@ -23,11 +21,11 @@ t=b.createElement(e);t.async=!0;
 t.src=v;
 s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)
-}(window, document,'script',
+}(window,document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
 
-fbq('init', '903362779500921');
-fbq('track', 'PageView');
+fbq('init','903362779500921');
+fbq('track','PageView');
 </script>
 
 <noscript>
@@ -37,168 +35,236 @@ src="https://www.facebook.com/tr?id=903362779500921&ev=PageView&noscript=1"/>
 <!-- END META PIXEL -->
 
 <style>
-
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html {
+    scroll-behavior:smooth;
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background: #080e20;
-    color: white;
+    font-family:Arial,sans-serif;
+    background:#080e20;
+    color:white;
 }
 
+/* HEADER */
+
 header {
-    padding: 25px 8%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+    width:100%;
+    padding:18px 7%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    background:#0d1529;
+    border-bottom:1px solid #26334d;
 }
 
 .logo {
-    font-size: 25px;
-    font-weight: bold;
+    display:flex;
+    align-items:center;
+    gap:12px;
+    font-size:21px;
+    font-weight:bold;
+}
+
+.logo img {
+    width:55px;
+    height:55px;
+    object-fit:contain;
+    border-radius:50%;
 }
 
 .logo span {
-    color: #00d69a;
+    color:#00d69a;
 }
 
+/* HERO */
+
 .hero {
-    min-height: 85vh;
-    display: flex;
-    align-items: center;
-    justify-content: space-around;
-    padding: 50px 8%;
-    gap: 40px;
+    min-height:85vh;
+    padding:70px 8%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:45px;
 }
 
 .content {
-    max-width: 550px;
+    max-width:550px;
 }
 
-.content h4 {
-    color: #00d69a;
-    letter-spacing: 4px;
-    margin-bottom: 20px;
+.tagline {
+    color:#00d69a;
+    letter-spacing:4px;
+    font-size:14px;
+    font-weight:bold;
 }
 
-.content h1 {
-    font-size: 58px;
-    line-height: 1.15;
-    margin-bottom: 25px;
+h1 {
+    font-size:60px;
+    line-height:1.12;
+    margin:22px 0;
 }
 
-.content h1 span {
-    color: #00d69a;
+h1 span {
+    color:#00d69a;
 }
 
 .content p {
-    color: #b9c2d5;
-    font-size: 18px;
-    line-height: 1.8;
+    color:#b9c3d7;
+    font-size:18px;
+    line-height:1.8;
 }
 
-.photo {
-    width: 420px;
-    max-width: 100%;
-    border: 5px solid #00d69a;
-    border-radius: 25px;
-    box-shadow: 0 0 35px #00d69a55;
-    object-fit: cover;
+/* PROFILE PHOTO */
+
+.photo-box {
+    width:430px;
+    max-width:100%;
+    padding:8px;
+    border-radius:50%;
+    background:linear-gradient(135deg,#00d69a,#1458a5);
+    box-shadow:0 0 45px #00d69a55;
 }
+
+.photo-box img {
+    width:100%;
+    aspect-ratio:1/1;
+    display:block;
+    object-fit:cover;
+    border-radius:50%;
+}
+
+/* BUTTONS */
 
 .btn {
-    display: inline-block;
-    margin-top: 30px;
-    padding: 17px 28px;
-    background: #00d69a;
-    color: #06140f;
-    text-decoration: none;
-    font-size: 17px;
-    font-weight: bold;
-    border-radius: 10px;
-    transition: 0.3s;
+    display:inline-block;
+    margin-top:30px;
+    padding:17px 28px;
+    background:#00d69a;
+    color:#06140f;
+    text-decoration:none;
+    font-weight:bold;
+    font-size:17px;
+    border-radius:10px;
+    transition:0.3s;
 }
 
 .btn:hover {
-    background: #00b982;
-    transform: translateY(-3px);
+    background:#00b982;
+    transform:translateY(-3px);
 }
+
+/* ABOUT */
 
 .about {
-    padding: 75px 8%;
-    text-align: center;
-    background: #121a30;
+    padding:80px 8%;
+    text-align:center;
+    background:#121a30;
 }
 
-.about h2 {
-    font-size: 35px;
-    margin-bottom: 25px;
+.section-title {
+    font-size:36px;
+    margin-bottom:25px;
 }
 
 .about p {
-    color: #b9c2d5;
-    max-width: 750px;
-    margin: auto;
-    line-height: 1.9;
-    font-size: 17px;
+    max-width:750px;
+    margin:auto;
+    color:#b9c3d7;
+    line-height:1.9;
+    font-size:17px;
 }
+
+/* CONTACT */
 
 .contact {
-    padding: 70px 8%;
-    text-align: center;
-}
-
-.contact h2 {
-    font-size: 32px;
-    margin-bottom: 15px;
+    padding:80px 8%;
+    text-align:center;
 }
 
 .contact p {
-    color: #b9c2d5;
+    color:#b9c3d7;
+    margin-top:15px;
+    line-height:1.8;
 }
+
+/* FOOTER */
 
 footer {
-    padding: 30px 8%;
-    text-align: center;
-    background: #050916;
-    color: #9ba8bd;
-    font-size: 13px;
-    line-height: 1.8;
+    padding:35px 8%;
+    text-align:center;
+    background:#050916;
+    color:#9ba8bd;
+    font-size:13px;
+    line-height:1.8;
 }
 
-@media(max-width: 768px) {
+footer a {
+    color:#00d69a;
+    text-decoration:none;
+}
 
-    .hero {
-        flex-direction: column-reverse;
-        text-align: center;
-        padding-top: 40px;
-    }
+/* MOBILE */
 
-    .content h1 {
-        font-size: 43px;
-    }
+@media(max-width:768px) {
 
-    .photo {
-        width: 300px;
+    header {
+        padding:15px 5%;
     }
 
     .logo {
-        font-size: 21px;
+        font-size:18px;
+    }
+
+    .logo img {
+        width:45px;
+        height:45px;
+    }
+
+    .hero {
+        flex-direction:column-reverse;
+        text-align:center;
+        padding:50px 6%;
+        gap:45px;
+    }
+
+    h1 {
+        font-size:43px;
+    }
+
+    .photo-box {
+        width:300px;
+    }
+
+    .content p {
+        font-size:16px;
+    }
+
+    .section-title {
+        font-size:29px;
     }
 }
-
 </style>
 </head>
 
 <body>
 
+<!-- HEADER -->
+
 <header>
     <div class="logo">
-        TRADE <span>WITH VIKAS</span>
+
+        <img src="logo.png" alt="Trade With Vikas Logo">
+
+        <div>
+            TRADE <span>WITH VIKAS</span>
+        </div>
+
     </div>
 </header>
 
@@ -208,7 +274,9 @@ footer {
 
     <div class="content">
 
-        <h4>WELCOME TO MY WORLD</h4>
+        <div class="tagline">
+            WELCOME TO MY WORLD
+        </div>
 
         <h1>
             TRADE WITH
@@ -226,26 +294,32 @@ footer {
         href="https://t.me/+HNFm2WvKQQhlMzg1"
         target="_blank"
         rel="noopener noreferrer"
-        onclick="if(typeof fbq==='function') fbq('trackCustom','TelegramClick');">
+        onclick="if(window.fbq) fbq('trackCustom','TelegramClick');">
             JOIN TELEGRAM 🚀
         </a>
 
     </div>
 
-    <img src="profile.png"
-    alt="Vikas"
-    class="photo">
+    <div class="photo-box">
+
+        <img src="profile.png"
+        alt="Vikas">
+
+    </div>
 
 </section>
 
 <!-- ABOUT SECTION -->
 
-<section class="about">
+<section class="about" id="about">
 
-    <h2>ABOUT TRADE WITH VIKAS</h2>
+    <h2 class="section-title">
+        ABOUT TRADE WITH VIKAS
+    </h2>
 
     <p>
         Welcome to Trade With Vikas.
+
         Join our Telegram community to stay
         connected and learn about the stock market.
 
@@ -259,7 +333,9 @@ footer {
 
 <section class="contact">
 
-    <h2>JOIN OUR COMMUNITY</h2>
+    <h2 class="section-title">
+        JOIN OUR COMMUNITY
+    </h2>
 
     <p>
         Connect with Trade With Vikas on Telegram.
